@@ -5,9 +5,9 @@
 cask "grayling" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.11"
-  sha256 arm:   "a7aed0f5fe4a6fa711e42147c699eb22fe25de64961c4f4352e40d5c4992d120",
-         intel: "26b3bd29dbbd356ce507b8ed86a9f7849040a1e3e8a561be176cd56d5c5f5f5d"
+  version "0.1.12"
+  sha256 arm:   "f86767f848d4795baacc6b0ed096c6af933f0b3c7ccd788305b290cafd03f16d",
+         intel: "8566805aa75a27a222ba6ff63e645c32ead06b5ac00d6bf5966f7f83d6d3af8a"
 
   url "https://github.com/algoprog/grayling/releases/download/v#{version}/Grayling-macos-#{arch}.dmg"
   name "Grayling"
